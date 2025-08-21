@@ -577,7 +577,7 @@ function App() {
                             Voir
                           </Button>
                         </DialogTrigger>
-                        <DialogContent className="max-w-4xl">
+                        <DialogContent className="max-w-4xl" onInteractOutside={(e) => e.preventDefault()}>
                           <DialogHeader>
                             <DialogTitle>{car.brand} {car.model}</DialogTitle>
                           </DialogHeader>
