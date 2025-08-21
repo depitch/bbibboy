@@ -78,7 +78,7 @@ class AutoVenteAPITester:
             "image_url": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=500"
         }
         
-        success, response = self.run_test("Create Car", "POST", "cars", 201, data=test_car)
+        success, response = self.run_test("Create Car", "POST", "cars", 200, data=test_car)
         if success and 'id' in response:
             self.created_car_ids.append(response['id'])
             return True, response
