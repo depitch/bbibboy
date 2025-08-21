@@ -288,7 +288,7 @@ function App() {
                   Ajouter une voiture
                 </Button>
               </DialogTrigger>
-              <DialogContent className="max-w-2xl max-h-[80vh] overflow-y-auto">
+              <DialogContent className="max-w-2xl max-h-[80vh] overflow-y-auto" onInteractOutside={(e) => e.preventDefault()}>
                 <DialogHeader>
                   <DialogTitle>Ajouter une nouvelle voiture</DialogTitle>
                 </DialogHeader>
