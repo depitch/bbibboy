@@ -497,12 +497,12 @@ function App() {
                 </div>
                 <div>
                   <Label>Carburant</Label>
-                  <Select value={filters.fuelType} onValueChange={(value) => setFilters({...filters, fuelType: value})}>
+                  <Select value={filters.fuelType} onValueChange={(value) => setFilters({...filters, fuelType: value === "tous" ? "" : value})}>
                     <SelectTrigger>
                       <SelectValue placeholder="Tous" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="">Tous</SelectItem>
+                      <SelectItem value="tous">Tous</SelectItem>
                       <SelectItem value="Essence">Essence</SelectItem>
                       <SelectItem value="Diesel">Diesel</SelectItem>
                       <SelectItem value="Électrique">Électrique</SelectItem>
