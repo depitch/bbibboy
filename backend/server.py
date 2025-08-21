@@ -105,7 +105,7 @@ async def get_status_checks():
     return [StatusCheck(**parse_from_mongo(status_check)) for status_check in status_checks]
 
 # Car CRUD endpoints
-@api_router.post("/cars", response_model=Car)
+@api_router.post("/cars", response_model=Car, status_code=201)
 async def create_car(car_data: CarCreate):
     car_obj = Car(**car_data.dict())
     car_dict = prepare_for_mongo(car_obj.dict())
